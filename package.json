@@ -1,0 +1,18 @@
+{
+  "name": "snipy-tracker-email-server",
+  "version": "1.0.0",
+  "description": "Email API server for Snipy Tracker",
+  "main": "email-api.js",
+  "scripts": {
+    "start": "node email-api.js",
+    "dev": "node email-api.js"
+  },
+  "keywords": ["email", "api", "snipy-tracker"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "nodemailer": "^6.9.8",
+    "cors": "^2.8.5"
+  }
+}
